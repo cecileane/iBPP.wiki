@@ -1,5 +1,3 @@
-# Input files for iBPP
-
 iBPP requires 4 input files:
 - Control file (same format as BPP)
 - Sequence file (same format as BPP)
