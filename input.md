@@ -82,7 +82,7 @@ The only different lines from the BPP control file are:
 - `nu0 = 0` which is the prior parameter for the trait variance
 - `kappa0 = 0` which is the prior parameter for the mean given sigma
 
-Note that we do not specify the hyperparameters for `mu0` or `sigma0`. This is because the traits are standarized, so these hyperparameters are chosen internally as `mu0=0` and `sigma0=1`.
+Note that we do not specify the hyperparameters for `mu0` or `sigma0`. This is because the traits are standardized, so these hyperparameters are chosen internally as `mu0=0` and `sigma0=1`.
 
 ## Sequence file
 
