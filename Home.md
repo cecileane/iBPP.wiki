@@ -9,7 +9,7 @@ We will cover the following topics:
 - [Introduction](https://github.com/cecileane/iBPP/wiki/introduction)
     - What is iBPP?
     - Joint Bayesian inference for genes and traits
-    - Performance of iBPP: why include traits in species delimination?
+    - Performance of iBPP: why include traits in species delimitation?
     - Main assumptions of iBPP
 - [Installation](https://github.com/cecileane/iBPP/wiki/installation) of iBPP
     - Compilation in Linux/Mac
