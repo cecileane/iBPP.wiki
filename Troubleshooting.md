@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Most of iBPP problems/errors come from:
 - not being able to compile the executable
 - files not formatted correctly
