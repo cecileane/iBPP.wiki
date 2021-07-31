@@ -1,5 +1,3 @@
-# Introduction
-
 ## What is iBPP?
 
 iBPP is a method for species delimitation that builds on BPP by incorporating morphological trait data.
