@@ -1,5 +1,3 @@
-# Installation of iBPP
-
 1. Git clone the `iBPP` repository. Go to your terminal, and type:
 ```
 git clone https://github.com/cecileane/iBPP.git
