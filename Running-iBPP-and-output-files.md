@@ -1,5 +1,3 @@
-# Running iBPP
-
 Running iBPP is as simple as typing the following commands in the terminal:
 ```
 cd examples
