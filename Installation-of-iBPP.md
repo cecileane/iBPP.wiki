@@ -20,7 +20,7 @@ bpp.c       ibpp        paml.h      tools.c     treespace.c treesub.c
 - works well with, for example: `gcc v5` (Linux), or `clang v7.0.2`, `clang v12.0.5` (OSX)
 - compiles (an executable is produced) but doesn't work with `gcc v6.1.0` `gcc v6.5` or `gcc v7.5.0` (Unbuntu 18.04)
 
-You can check your version of `clang` (and similarly `gcc`) with `clang --version` in the terminal.
+You can check your version of `clang` (and similarly `gcc`) with `clang --version` in the terminal. To enforce a version of the compiler (say `gcc v5`, you can do `gcc-5 -o ibpp -O3 bpp.c tools.c -lm -std=c89`.
 
 
 4. Move the executable to a directory in your PATH, typically `~/bin/` to be able to run iBPP from any path: `mv ibpp ~/bin/`. 
