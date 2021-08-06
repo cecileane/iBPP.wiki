@@ -18,7 +18,7 @@ bpp.c       ibpp        paml.h      tools.c     treespace.c treesub.c
 
 **Warning:** The code compiles, but does not work with the more recent compilers:
 - works well with, for example: `gcc v5` (Linux), or `clang v7.0.2`, `clang v12.0.5` (OSX)
-- compiles (an executable is produced) but doesn't work with `gcc v6.1.0` or `gcc v7.5.0` (Unbuntu 18.04)
+- compiles (an executable is produced) but doesn't work with `gcc v6.1.0` `gcc v6.5` or `gcc v7.5.0` (Unbuntu 18.04)
 
 You can check your version of `clang` (and similarly `gcc`) with `clang --version` in the terminal.
 
