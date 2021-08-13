@@ -21,7 +21,7 @@ The likelihood of the genetic data is given by
 
 <br><img src="images/genes-lik.png" width="200">
 
-where $A_i$ represent the ith alignment, $G_i$ represent the ith gene tree for $i=1,...,k$. $S$ represents the species tree, $\theta$ represents the vector of population sizes and $\tau$ represent the vector of divergence times. The first term corresponds to a substitution model along gene trees, and the second term corresponds to the coalescent model for gene trees under a species tree.
+where <img src="https://render.githubusercontent.com/render/math?math=A_i"> represent the ith alignment, $G_i$ represent the ith gene tree for $i=1,...,k$. $S$ represents the species tree, $\theta$ represents the vector of population sizes and $\tau$ represent the vector of divergence times. The first term corresponds to a substitution model along gene trees, and the second term corresponds to the coalescent model for gene trees under a species tree.
 
 For the likelihood of the trait data, we need to understand the evolutionary model for continuous traits.
 
