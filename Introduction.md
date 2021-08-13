@@ -31,7 +31,7 @@ Each trait is assumed to display a between-species variation and a within-specie
 
 <br><img src="images/tree-lambda.png" width="500">
 
-The likelihood for $p$ traits is given by
+The likelihood for p traits is given by
 
 <br><img src="images/traits-lik.png" width="200">
 
