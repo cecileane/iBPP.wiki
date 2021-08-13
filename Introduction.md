@@ -27,7 +27,7 @@ For the likelihood of the trait data, we need to understand the evolutionary mod
 
 ### Evolutionary model for continuous traits
 
-Each trait is assumed to display a between-species variation and a within-species variation. The parameter <img src="https://render.githubusercontent.com/render/math?math=\lambda"> models the between-to-within species variance ratio so that the expected variance of species means from the Brownian motion is <img src="https://render.githubusercontent.com/render/math?math=\lambda \sigma^2"> and the within-species variance is <img src="https://render.githubusercontent.com/render/math?math=(1-\lambda) \sigma^2">. A trait under selection is expected to have a high value of <img src="https://render.githubusercontent.com/render/math?math=\lambda)"> as selection pressure is expected to reduce trait variation within species. Each trait is allowed to have its own <img src="https://render.githubusercontent.com/render/math?math=\lambda">.
+Each trait is assumed to display a between-species variation and a within-species variation. The parameter <img src="https://render.githubusercontent.com/render/math?math=\lambda"> models the between-to-within species variance ratio so that the expected variance of species means from the Brownian motion is <img src="https://render.githubusercontent.com/render/math?math=\lambda \sigma^2"> and the within-species variance is <img src="https://render.githubusercontent.com/render/math?math=(1-\lambda) \sigma^2">. A trait under selection is expected to have a high value of <img src="https://render.githubusercontent.com/render/math?math=\lambda"> as selection pressure is expected to reduce trait variation within species. Each trait is allowed to have its own <img src="https://render.githubusercontent.com/render/math?math=\lambda">.
 
 <br><img src="images/tree-lambda.png" width="500">
 
@@ -35,17 +35,17 @@ The likelihood for $p$ traits is given by
 
 <br><img src="images/traits-lik.png" width="200">
 
-where each trait $Y_i \sim N(\mu_i,\sigma_i V_{\lambda_i})$. The covariance matrix $V_{\lambda}$ is the standard Brownian motion covariance matrix where each species is represented by a polytomy with k tips for k individuals and each branch leading to an individual is assigned length $1-\lambda$ and the species tree (one tip per species) is scaled to have total height of $\lambda$.
+where each trait <img src="https://render.githubusercontent.com/render/math?math=Y_i \sim N(\mu_i,\sigma_i V_{\lambda_i})">. The covariance matrix <img src="https://render.githubusercontent.com/render/math?math=V_{\lambda}"> is the standard Brownian motion covariance matrix where each species is represented by a polytomy with k tips for k individuals and each branch leading to an individual is assigned length <img src="https://render.githubusercontent.com/render/math?math=1-\lambda"> and the species tree (one tip per species) is scaled to have total height of <img src="https://render.githubusercontent.com/render/math?math=\lambda">.
 
 ### Priors
 
-- A noninformative uniform prior (0,1) is placed on $\lambda$
-- A conjugate prior is placed on the total variance $\sigma^2$: inverse chi-squared distribution with prior variance $\sigma^2_0$ and $\nu_0$ degrees of freedom
-- A conjugate prior is placed on the trait mean at the root of the species tree given $\sigma^2$: normal distribution with prior mean $\mu_0$ and prior variance $(1'V_{\lambda}1)^{-1} \sigma^2 n/ \kappa_0$. This variance is chosen so that it is proportional to the sampling variance of the maximum likelihood estimator.
+- A noninformative uniform prior (0,1) is placed on <img src="https://render.githubusercontent.com/render/math?math=\lambda">
+- A conjugate prior is placed on the total variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">: inverse chi-squared distribution with prior variance <img src="https://render.githubusercontent.com/render/math?math=\sigma_0^2"> and <img src="https://render.githubusercontent.com/render/math?math=\nu_0"> degrees of freedom
+- A conjugate prior is placed on the trait mean at the root of the species tree given <img src="https://render.githubusercontent.com/render/math?math=\sigma_0^2">: normal distribution with prior mean <img src="https://render.githubusercontent.com/render/math?math=\mu_0"> and prior variance <img src="https://render.githubusercontent.com/render/math?math=(1'V_{\lambda}1)^{-1} \sigma^2 n/ \kappa_0">. This variance is chosen so that it is proportional to the sampling variance of the maximum likelihood estimator.
 
-Given that the prior for $(\mu,\sigma^2)$ is conjugate, the posterior is also Normal-Inverse Chi-square. For each trait, $(\mu,\sigma^2)$ can be integrated out leading to a tractable marginal likelihood $P(Y|V_{\lambda})$.
+Given that the prior for <img src="https://render.githubusercontent.com/render/math?math=(\mu,\sigma^2)"> is conjugate, the posterior is also Normal-Inverse Chi-square. For each trait, <img src="https://render.githubusercontent.com/render/math?math=(\mu,\sigma^2)"> can be integrated out leading to a tractable marginal likelihood <img src="https://render.githubusercontent.com/render/math?math=P(Y|V_{\lambda})">.
 
-For simplicity, we assume that multiple traits are independent with independent phylogenetic signals $\lambda$ a prior (but see paper Appendix). The parameter $\lambda$ is dropped from the model when there is only one species via rjMCMC to move between the one-species model and a two-species model.
+For simplicity, we assume that multiple traits are independent with independent phylogenetic signals <img src="https://render.githubusercontent.com/render/math?math=\lambda"> (but see paper Appendix). The parameter <img src="https://render.githubusercontent.com/render/math?math=\lambda"> is dropped from the model when there is only one species via rjMCMC to move between the one-species model and a two-species model.
 
 ## Performance of iBPP: why include traits in species delimitation?
 
@@ -54,8 +54,8 @@ For simplicity, we assume that multiple traits are independent with independent 
 <br><img src="images/sim-tree.png" width="500">
 
 - We simulated data on three species and used a guide tree with 5 putative species
-- We simulated 5 individuals per putative species, 3 traits, $\lambda=0.7$, 4 loci with 600 bp each, $u=1$ coalescent unit from root to tip, rescaled population size $\theta=0.001$
-- We allowed for migration: $M=0.1,1,5,10$ expected migrant individuals from population i to j per generation. Only migrations between sisters ABC and DE and between sisters AB anc D were allowed. Under migration, $\lambda=0.7$ was kept constant assuming that sampled traits are unaffected by the flow of genes
+- We simulated 5 individuals per putative species, 3 traits, <img src="https://render.githubusercontent.com/render/math?math=\lambda=0.7">, 4 loci with 600 bp each, <img src="https://render.githubusercontent.com/render/math?math=u=1"> coalescent unit from root to tip, rescaled population size <img src="https://render.githubusercontent.com/render/math?math=\theta=0.001">
+- We allowed for migration: <img src="https://render.githubusercontent.com/render/math?math=M=0.1,1,5,10"> expected migrant individuals from population i to j per generation. Only migrations between sisters ABC and DE and between sisters AB anc D were allowed. Under migration, <img src="https://render.githubusercontent.com/render/math?math=\lambda=0.7"> was kept constant assuming that sampled traits are unaffected by the flow of genes
 
 #### Posterior probability of the true species tree
 
@@ -73,8 +73,8 @@ For simplicity, we assume that multiple traits are independent with independent 
 
 We simulated two scenarios that violate the assumptions of the trait model:
 
-1. **Trait plasticity:** The level of plasticity was measured as the proportion of traits for which two populations of a given species have different means. This models a plastic response to an environmental variable that differs between two populations in a species. Plasticity level was varied between 0 and 0.1, 6 traits at $\lambda=0.7$, 4 genes ($M=0,5$).
-2. **Non-Brownian motion evolution:** We simulated an Ornstein-Uhlenbeck (OU) process for the species mean evolution with $\lambda$ still controlling the between-to-within species variance. We varied the number of traits from 3 to 100 and $\lambda$ from 0.3 to 0.7. For these analysis, we only used trait data in iBPP.
+1. **Trait plasticity:** The level of plasticity was measured as the proportion of traits for which two populations of a given species have different means. This models a plastic response to an environmental variable that differs between two populations in a species. Plasticity level was varied between 0 and 0.1, 6 traits at <img src="https://render.githubusercontent.com/render/math?math=\lambda=0.7">, 4 genes (M=0,5).
+2. **Non-Brownian motion evolution:** We simulated an Ornstein-Uhlenbeck (OU) process for the species mean evolution with $\lambda$ still controlling the between-to-within species variance. We varied the number of traits from 3 to 100 and <img src="https://render.githubusercontent.com/render/math?math=\lambda"> from 0.3 to 0.7. For these analysis, we only used trait data in iBPP.
 
 #### Effects of trait plasticity on species delimitation with iBPP
 
