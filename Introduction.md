@@ -21,13 +21,13 @@ The likelihood of the genetic data is given by
 
 <br><img src="images/genes-lik.png" width="200">
 
-where <img src="https://render.githubusercontent.com/render/math?math=A_i"> represent the ith alignment, $G_i$ represent the ith gene tree for $i=1,...,k$. $S$ represents the species tree, $\theta$ represents the vector of population sizes and $\tau$ represent the vector of divergence times. The first term corresponds to a substitution model along gene trees, and the second term corresponds to the coalescent model for gene trees under a species tree.
+where <img src="https://render.githubusercontent.com/render/math?math=A_i"> represent the ith alignment, <img src="https://render.githubusercontent.com/render/math?math=G_i"> represent the ith gene tree for <img src="https://render.githubusercontent.com/render/math?math=i=1,...,k">. <img src="https://render.githubusercontent.com/render/math?math=S"> represents the species tree, <img src="https://render.githubusercontent.com/render/math?math=\theta"> represents the vector of population sizes and <img src="https://render.githubusercontent.com/render/math?math=\tau"> represent the vector of divergence times. The first term corresponds to a substitution model along gene trees, and the second term corresponds to the coalescent model for gene trees under a species tree.
 
 For the likelihood of the trait data, we need to understand the evolutionary model for continuous traits.
 
 ### Evolutionary model for continuous traits
 
-Each trait is assumed to display a between-species variation and a within-species variation. The parameter $\lambda$ models the between-to-within species variance ratio so that the expected variance of species means from the Brownian motion is $\lambda \sigma^2$ and the within-species variance is $(1-\lambda) \sigma^2$. A trait under selection is expected to have a high value of $\lambda$ as selection pressure is expected to reduce trait variation within species. Each trait is allowed to have its own $\lambda$.
+Each trait is assumed to display a between-species variation and a within-species variation. The parameter <img src="https://render.githubusercontent.com/render/math?math=\lambda"> models the between-to-within species variance ratio so that the expected variance of species means from the Brownian motion is <img src="https://render.githubusercontent.com/render/math?math=\lambda \sigma^2"> and the within-species variance is <img src="https://render.githubusercontent.com/render/math?math=(1-\lambda) \sigma^2">. A trait under selection is expected to have a high value of <img src="https://render.githubusercontent.com/render/math?math=\lambda)"> as selection pressure is expected to reduce trait variation within species. Each trait is allowed to have its own <img src="https://render.githubusercontent.com/render/math?math=\lambda">.
 
 <br><img src="images/tree-lambda.png" width="500">
 
