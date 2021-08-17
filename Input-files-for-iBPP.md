@@ -13,7 +13,7 @@ This is an example of a control file for iBPP. You can also find it in the `exam
 * example file to analyze data: genes and traits   *
 * run at the command line:  ibpp 5s.trait.bpp.ctl  *
 
-          seed = 1234     * change this to positive integer to fix the seed
+          seed = 1234     * change this to positive integer to fix the seed, or to -1 for a random seed
 
        seqfile = 5s.sequences.txt
       Imapfile = 5s.Imap.txt
