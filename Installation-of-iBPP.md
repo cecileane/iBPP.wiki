@@ -2,6 +2,7 @@
 ```
 git clone https://github.com/cecileane/iBPP.git
 ```
+Note that you can keep an updated version of the repo with `git pull` after changes have been made.
 
 2. Navigate to the source directory: `cd iBPP/src/`
 
